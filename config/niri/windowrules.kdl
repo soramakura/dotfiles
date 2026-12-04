@@ -23,4 +23,7 @@ window-rule {
 window-rule {
     match title="^Bitwarden"
     open-floating true
+
+    default-column-width { fixed 500; }
+    default-window-height { fixed 570; }
 }
